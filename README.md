@@ -1,0 +1,2 @@
+# lebanonmail.hsbc.com-
+hsbc
